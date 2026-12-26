@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TeamBoard API
 
 TeamBoard is a Django REST Framework backend for a B2B technical knowledge base. Companies register, receive an automatically generated API key and JWT access token, search curated question-and-answer entries, and have their searches logged. Platform administrators can view aggregate usage statistics.
@@ -279,3 +280,7 @@ TeamBoard/
 3. Run `python manage.py check` and `python manage.py makemigrations --check --dry-run`.
 4. Export the Postman collection for all four endpoints.
 5. Verify the instructor can follow the setup instructions using a fresh PostgreSQL database.
+=======
+# TeamBoard
+A Django REST Framework-based B2B Knowledge Base API with API key authentication, searchable Q&amp;A, query tracking, and admin analytics.
+>>>>>>> edc6cdd624234d55abdfcc14b080f095a9c1f83f
